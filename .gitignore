@@ -15,6 +15,7 @@ build/
 coverage/
 
 
+.env
 .env.*.local
 
 
